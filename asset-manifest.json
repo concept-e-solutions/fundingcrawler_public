@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/funding-crawler/static/css/main.1d8aa236.css",
+    "main.js": "/funding-crawler/static/js/main.aae8c768.js",
+    "static/media/logo.png": "/funding-crawler/static/media/logo.51ec725eea2756ac40b7.png",
+    "index.html": "/funding-crawler/index.html",
+    "main.1d8aa236.css.map": "/funding-crawler/static/css/main.1d8aa236.css.map",
+    "main.aae8c768.js.map": "/funding-crawler/static/js/main.aae8c768.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1d8aa236.css",
+    "static/js/main.aae8c768.js"
+  ]
+}
